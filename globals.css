@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{background:#FAF7F2;color:#1C1B19}
+.glass{background:rgba(250,247,242,.14);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.28)}
+.price-pin{background:#1C1B19;color:#E8DFD0;border:1px solid #B8975A;padding:2px 8px;font:600 12px Inter,sans-serif;white-space:nowrap;border-radius:2px}
+:focus-visible{outline:2px solid #B8975A;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
